@@ -1634,3 +1634,10 @@ html.fl-dim .wa-float:not(.hidden),html.fl-dim .scroll-arrows{opacity:.4}
 .work-more{display:block;margin-top:6px;color:var(--accent);font-weight:600}
 .wk-live{text-align:center;margin:var(--s-3) 0 0;font-size:.9375rem}
 .menu .m-qalm small{display:block;font-size:.42em;font-weight:500;letter-spacing:0;opacity:.6;margin-top:.1em}
+
+/* our works: Smile row (31 Dec 2026) */
+.wk-smile{display:inline-flex;align-items:center;gap:.24em}
+.wk-smile svg{height:.95em;width:auto;flex:none}
+.wk-shot{display:block;width:fit-content;margin-inline:auto}
+.wk-shot img{display:block;width:min(66vw,280px);height:auto}
+@media (max-width:599px){.wk-smile+.wk-sub{flex-basis:100%}}
